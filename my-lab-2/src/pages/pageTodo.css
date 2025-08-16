@@ -1,0 +1,40 @@
+.todo-page {
+	min-height: 100vh;
+	background-color: #212121;
+	color: white;
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.todo-title {
+	font-size: 2rem;
+	color: #dcbadb;
+	margin-bottom: 20px;
+	text-align: center;
+}
+
+.filter-container {
+	margin: 15px 0;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.filter-container label {
+	color: #ccc;
+}
+
+.filter-container select {
+	padding: 8px 12px;
+	background-color: #333;
+	color: white;
+	border: 1px solid #555;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+.filter-container select:hover {
+	border-color: #dcbadb;
+}

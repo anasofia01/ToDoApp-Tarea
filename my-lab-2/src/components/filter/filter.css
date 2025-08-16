@@ -1,0 +1,38 @@
+.filter-container {
+	margin: 20px 0;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	background-color: #2b2b2b;
+	padding: 10px 15px;
+	border-radius: 8px;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.filter-container label {
+	font-size: 0.95rem;
+	font-weight: 500;
+	color: #dcbadb;
+}
+
+.filter-container select {
+	padding: 8px 12px;
+	background-color: #333;
+	color: white;
+	border: 1px solid #555;
+	border-radius: 6px;
+	font-size: 0.9rem;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.filter-container select:hover {
+	border-color: #dcbadb;
+	background-color: #3d3d3d;
+}
+
+.filter-container select:focus {
+	outline: none;
+	border-color: #b89ac1;
+	box-shadow: 0 0 4px #b89ac1;
+}

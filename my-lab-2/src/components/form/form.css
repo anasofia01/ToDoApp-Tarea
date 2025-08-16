@@ -1,0 +1,33 @@
+.task-form {
+	display: flex;
+	gap: 10px;
+	margin-bottom: 20px;
+	width: 100%;
+	max-width: 500px;
+}
+
+.task-form input,
+.task-form select {
+	flex: 1;
+	padding: 10px;
+	background-color: #333;
+	color: white;
+	border: 1px solid #555;
+	border-radius: 5px;
+	outline: none;
+}
+
+.task-form button {
+	background-color: #dcbadb;
+	color: black;
+	border: none;
+	padding: 10px 15px;
+	border-radius: 5px;
+	cursor: pointer;
+	font-weight: bold;
+	transition: background 0.2s;
+}
+
+.task-form button:hover {
+	background-color: #b89ac1;
+}
